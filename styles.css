@@ -296,7 +296,6 @@ p {
 @media (max-width: 980px) {
     .topbar-nav {
         display: none;
-        /* Verberg horizontale links; gebruik drawer-menu */
     }
 
     .topbar {
@@ -305,12 +304,30 @@ p {
 
     .page-grid {
         grid-template-columns: 1fr;
-        grid-template-areas:
-            "main"
-            "sidebar";
+        grid-template-areas: none;
+        /* Gebruik order in plaats van vaste areas */
     }
 
-    /* Op tablet schalen de mini-posts netjes naar een 2-koloms grid */
+    /* Loskoppelen van de sidebar-container zodat kinderen items van .page-grid worden */
+    .sidebar {
+        display: contents;
+    }
+
+    .sidebar-intro {
+        order: -1;
+    }
+
+    .main-feed {
+        order: 0;
+    }
+
+    .sidebar-miniposts,
+    .sidebar-posts-list,
+    .sidebar-about,
+    .sidebar-footer {
+        order: 1;
+    }
+
     .miniposts-grid {
         grid-template-columns: repeat(2, 1fr);
     }
