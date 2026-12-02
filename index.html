@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Imperfect — CSS Grid Skelet</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Sticky Topbar -->
+    <header class="topbar" id="top">
+        <div class="topbar-brand">
+            <a href="#top">FUTURE IMPERFECT</a>
+        </div>
+
+        <nav class="topbar-nav" aria-label="Hoofdnavigatie">
+            <ul>
+                <li><a href="#articles">Artikelen</a></li>
+                <li><a href="#intro">Intro</a></li>
+                <li><a href="#mini-posts">Mini-posts</a></li>
+                <li><a href="#posts-list">Posts Lijst</a></li>
+                <li><a href="#about">Over</a></li>
+            </ul>
+        </nav>
+
+        <div class="topbar-actions">
+            <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="drawer-menu">
+                Menu ☰
+            </button>
+        </div>
+    </header>
+
+    <!-- Klikbare Overlay & Slide-over Menu -->
+    <div class="menu-overlay" id="menu-overlay" hidden></div>
+
+    <aside class="drawer-menu" id="drawer-menu" aria-label="Zijmenu" hidden>
+        <div class="drawer-header">
+            <strong>Navigatie</strong>
+            <button type="button" id="menu-close" aria-label="Sluit menu">✕</button>
+        </div>
+        <nav class="drawer-nav">
+            <ul>
+                <li><a href="#top" class="drawer-link">Bovenkant pagina</a></li>
+                <li><a href="#articles" class="drawer-link">Artikelenfeed</a></li>
+                <li><a href="#intro" class="drawer-link">Introductie</a></li>
+                <li><a href="#mini-posts" class="drawer-link">Mini-posts</a></li>
+                <li><a href="#posts-list" class="drawer-link">Recente posts lijst</a></li>
+                <li><a href="#about" class="drawer-link">Over deze site</a></li>
+                <li><a href="#footer" class="drawer-link">Footer</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Hoofdlayout Container (Sidebar + Main Feed) -->
+    <div class="page-grid">
+
+        <!-- Hoofdcontent: Artikelenfeed -->
+        <main class="main-feed" id="articles">
+
+            <article class="post-card">
+                <header class="post-header">
+                    <div class="post-title">
+                        <h2><a href="#articles">Magna sed adipiscing</a></h2>
+                        <p>Lorem ipsum dolor amet nullam consequat etiam feugiat</p>
+                    </div>
+                    <div class="post-meta">
+                        <time datetime="2026-11-01">1 november 2026</time>
+                        <span>Jane Doe</span>
+                    </div>
+                </header>
+                <a href="#articles" class="post-image">
+                    <img src="https://picsum.photos/840/340?random=1" alt="Artikel afbeelding 1" width="840"
+                        height="340">
+                </a>
+                <p class="post-excerpt">
+                    Mauris neque quam, fermentum ut nisl vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod
+                    placerat. Vivamus porttitor magna enim, ac accumsan tortor cursus at.
+                </p>
+                <footer class="post-footer">
+                    <a href="#articles">Lees meer</a>
+                    <ul class="post-stats">
+                        <li>Algemeen</li>
+                        <li>♥ 28</li>
+                        <li>💬 128</li>
+                    </ul>
+                </footer>
+            </article>
+
+            <article class="post-card">
+                <header class="post-header">
+                    <div class="post-title">
+                        <h2><a href="#articles">Ultricies sed magna euismod</a></h2>
+                        <p>Lorem ipsum dolor amet nullam consequat etiam feugiat</p>
+                    </div>
+                    <div class="post-meta">
+                        <time datetime="2026-10-25">25 oktober 2026</time>
+                        <span>Jane Doe</span>
+                    </div>
+                </header>
+                <a href="#articles" class="post-image">
+                    <img src="https://picsum.photos/840/340?random=2" alt="Artikel afbeelding 2" width="840"
+                        height="340">
+                </a>
+                <p class="post-excerpt">
+                    Phasellus sed ultricies mi non congue ullam corper. Praesent tincidunt sed tellus ut rutrum. Sed
+                    vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.
+                </p>
+                <footer class="post-footer">
+                    <a href="#articles">Lees meer</a>
+                    <ul class="post-stats">
+                        <li>Techniek</li>
+                        <li>♥ 42</li>
+                        <li>💬 64</li>
+                    </ul>
+                </footer>
+            </article>
+
+            <article class="post-card">
+                <header class="post-header">
+                    <div class="post-title">
+                        <h2><a href="#articles">Euismod et accumsan</a></h2>
+                        <p>Lorem ipsum dolor amet nullam consequat etiam feugiat</p>
+                    </div>
+                    <div class="post-meta">
+                        <time datetime="2026-10-22">22 oktober 2026</time>
+                        <span>Jane Doe</span>
+                    </div>
+                </header>
+                <a href="#articles" class="post-image">
+                    <img src="https://picsum.photos/840/340?random=3" alt="Artikel afbeelding 3" width="840"
+                        height="340">
+                </a>
+                <p class="post-excerpt">
+                    Cras mattis ante fermentum, malesuada neque vitae, eleifend erat. Phasellus non pulvinar erat. Fusce
+                    tincidunt, nisl eget mattis egestas, purus ipsum consequat orci.
+                </p>
+                <footer class="post-footer">
+                    <a href="#articles">Lees meer</a>
+                    <ul class="post-stats">
+                        <li>Design</li>
+                        <li>♥ 19</li>
+                        <li>💬 31</li>
+                    </ul>
+                </footer>
+            </article>
+
+            <nav class="pagination" aria-label="Paginering">
+                <a href="#articles">← Vorige pagina</a>
+                <a href="#articles">Volgende pagina →</a>
+            </nav>
+
+        </main>
+
+        <!-- Zijbalk -->
+        <aside class="sidebar">
+
+            <!-- 1. Intro-sectie -->
+            <section class="sidebar-intro" id="intro">
+                <img src="https://picsum.photos/100/100?random=10" alt="Logo avatar" width="100" height="100">
+                <h1>FUTURE IMPERFECT</h1>
+                <p>Een responsief CSS Grid skelet geïnspireerd op HTML5 UP.</p>
+            </section>
+
+            <!-- 2. Mini-posts (Kaartjes met afbeelding) -->
+            <section class="sidebar-miniposts" id="mini-posts">
+                <h2>Mini-posts</h2>
+                <div class="miniposts-grid">
+                    <article class="mini-post">
+                        <a href="#mini-posts">
+                            <img src="https://picsum.photos/350/175?random=11" alt="Mini post 1" width="350"
+                                height="175">
+                        </a>
+                        <header class="mini-post-header">
+                            <div>
+                                <h3><a href="#mini-posts">Vitae sed condimentum</a></h3>
+                                <time datetime="2026-10-20">20 oktober 2026</time>
+                            </div>
+                            <img src="https://picsum.photos/40/40?random=21" alt="Auteur" width="40" height="40">
+                        </header>
+                    </article>
+
+                    <article class="mini-post">
+                        <a href="#mini-posts">
+                            <img src="https://picsum.photos/350/175?random=12" alt="Mini post 2" width="350"
+                                height="175">
+                        </a>
+                        <header class="mini-post-header">
+                            <div>
+                                <h3><a href="#mini-posts">Rutrum neque accumsan</a></h3>
+                                <time datetime="2026-10-19">19 oktober 2026</time>
+                            </div>
+                            <img src="https://picsum.photos/40/40?random=22" alt="Auteur" width="40" height="40">
+                        </header>
+                    </article>
+
+                    <article class="mini-post">
+                        <a href="#mini-posts">
+                            <img src="https://picsum.photos/350/175?random=13" alt="Mini post 3" width="350"
+                                height="175">
+                        </a>
+                        <header class="mini-post-header">
+                            <div>
+                                <h3><a href="#mini-posts">Odio congue mattis</a></h3>
+                                <time datetime="2026-10-18">18 oktober 2026</time>
+                            </div>
+                            <img src="https://picsum.photos/40/40?random=23" alt="Auteur" width="40" height="40">
+                        </header>
+                    </article>
+                </div>
+            </section>
+
+            <!-- 3. Lijst met posts (Compact met thumbnail) -->
+            <section class="sidebar-posts-list" id="posts-list">
+                <h2>Recente Posts</h2>
+                <ul class="posts-list">
+                    <li>
+                        <article class="list-item">
+                            <img src="https://picsum.photos/64/64?random=31" alt="Thumbnail 1" width="64" height="64">
+                            <div>
+                                <h3><a href="#posts-list">Lorem ipsum fermentum ut nisl vitae</a></h3>
+                                <time datetime="2026-10-20">20 oktober 2026</time>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="list-item">
+                            <img src="https://picsum.photos/64/64?random=32" alt="Thumbnail 2" width="64" height="64">
+                            <div>
+                                <h3><a href="#posts-list">Convallis maximus nisl mattis nunc</a></h3>
+                                <time datetime="2026-10-15">15 oktober 2026</time>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="list-item">
+                            <img src="https://picsum.photos/64/64?random=33" alt="Thumbnail 3" width="64" height="64">
+                            <div>
+                                <h3><a href="#posts-list">Euismod placerat vivamus porttitor</a></h3>
+                                <time datetime="2026-10-10">10 oktober 2026</time>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 4. About-sectie -->
+            <section class="sidebar-about" id="about">
+                <h2>Over</h2>
+                <p>
+                    Mauris neque quam, fermentum ut nisl vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod
+                    placerat. Vivamus porttitor magna enim, ac accumsan tortor cursus at.
+                </p>
+                <a href="#about">Meer informatie</a>
+            </section>
+
+            <!-- 5. Footer -->
+            <footer class="sidebar-footer" id="footer">
+                <ul class="social-links">
+                    <li><a href="#footer">Twitter / X</a></li>
+                    <li><a href="#footer">Facebook</a></li>
+                    <li><a href="#footer">Instagram</a></li>
+                    <li><a href="#footer">RSS</a></li>
+                </ul>
+                <p>&copy; 2026 Future Imperfect Skelet. Afbeeldingen: Lorem Picsum.</p>
+            </footer>
+
+        </aside>
+
+    </div>
+
+</body>
+
+</html>
