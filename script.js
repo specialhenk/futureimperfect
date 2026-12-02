@@ -9,7 +9,6 @@ document.addEventListener('DOMContentLoaded', () => {
         drawerMenu.hidden = false;
         menuOverlay.hidden = false;
         menuToggle.setAttribute('aria-expanded', 'true');
-        document.body.style.overflow = 'hidden'; // Voorkom scrollen op de achtergrond
         menuClose.focus();
     }
 
@@ -18,7 +17,6 @@ document.addEventListener('DOMContentLoaded', () => {
         drawerMenu.hidden = true;
         menuOverlay.hidden = true;
         menuToggle.setAttribute('aria-expanded', 'false');
-        document.body.style.overflow = '';
         menuToggle.focus();
     }
 
