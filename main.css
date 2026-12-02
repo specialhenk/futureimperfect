@@ -1491,6 +1491,10 @@ button:disabled,
     width: 90em;
 }
 
+body.is-menu-visible #wrapper {
+    opacity: 0.15;
+}
+
 body.is-preload #wrapper {
     opacity: 0;
 }
