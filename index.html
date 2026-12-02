@@ -216,7 +216,16 @@
             <!-- 3. Lijst met posts (Compact met thumbnail) -->
             <section class="sidebar-posts-list" id="posts-list">
                 <h2>Recente Posts</h2>
-                <ul class="posts-list">
+                <ul class="posts-list" id="calendar-posts-list" aria-live="polite">
+                    <!-- Wordt dynamisch gevuld door script.js -->
+                </ul>
+
+                <nav class="posts-pagination" aria-label="Agenda paginering">
+                    <button type="button" id="posts-prev" disabled>← Vorige</button>
+                    <span id="posts-page-info">Pagina 1</span>
+                    <button type="button" id="posts-next" disabled>Volgende →</button>
+                </nav>
+                <!--<ul class="posts-list">
                     <li>
                         <article class="list-item">
                             <img src="https://picsum.photos/64/64?random=31" alt="Thumbnail 1" width="64" height="64">
@@ -244,7 +253,7 @@
                             </div>
                         </article>
                     </li>
-                </ul>
+                </ul>-->
             </section>
 
             <!-- 4. About-sectie -->
