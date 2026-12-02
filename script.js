@@ -49,8 +49,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Vul hier je eigen Google Calendar gegevens in
-    const CALENDAR_ID = '41d5175aba291557a781a64f97a5ab1319280097672d9efc7294fcb4239f4283@group.calendar.google.com'; // of 'primary' bij OAuth
-    const API_KEY = 'AIzaSyAaobeLNz_pxrs91vq77gaLmJe1Q1_G05A';
+    const CALENDAR_ID = ''; // of 'primary' bij OAuth
+    const API_KEY = '';
     const PAGE_SIZE = 3;
 
     const postsListEl = document.getElementById('calendar-posts-list');
