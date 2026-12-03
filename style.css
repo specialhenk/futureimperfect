@@ -175,7 +175,7 @@ p {
     display: grid;
     max-width: 1280px;
     margin: 0 auto;
-    padding: 1.5rem;
+    padding: 3rem;
     gap: 1rem
         /*1.5rem*/
     ;
@@ -214,7 +214,7 @@ p {
 .post-card {
     display: grid;
     gap: 1rem;
-    padding: 1.25rem;
+    padding: 1rem;
     background-color: #ffffff;
     /* Visuele kleur: Wit kaartje op blauwe feed */
 }
@@ -229,6 +229,10 @@ p {
 .post-meta {
     display: grid;
     text-align: right;
+}
+
+.post-excerpt {
+    margin-bottom: 1rem;
 }
 
 .post-footer {
@@ -386,8 +390,12 @@ xl	80rem (1280px)	@media (width >= 80rem) { ... }
 }
 
 @media (max-width: 768px) {
+    .page-grid {
+        padding: 3rem 0;
+    }
+
     .topbar {
-        padding: .5rem 1.5rem;
+        padding: .5rem 3rem;
     }
 }
 
