@@ -131,13 +131,11 @@ p {
     margin: 0 auto;
     padding: 1.5rem;
     gap: 1.5rem;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr))
-        /* ORIG 340px 1fr*/
-    ;
-    /*grid-template-rows: auto 1fr;
+    grid-template-columns: 340px 1fr;
+    grid-template-rows: auto 1fr;
     grid-template-areas:
         "intro   main"
-        "sidebar main";*/
+        "sidebar main";
     align-items: start;
 }
 
@@ -315,7 +313,6 @@ xl	80rem (1280px)	@media (width >= 80rem) { ... }
         grid-template-columns: 1fr auto;
     }
 
-    /* TEST: Automatische breakpoints middels: grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     .page-grid {
         grid-template-columns: 1fr;
         grid-template-rows: auto;
@@ -324,7 +321,6 @@ xl	80rem (1280px)	@media (width >= 80rem) { ... }
             "main"
             "sidebar";
     }
-    */
 
     .miniposts-grid {
         grid-template-columns: repeat(2, 1fr);
