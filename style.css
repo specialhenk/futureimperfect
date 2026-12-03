@@ -15,7 +15,17 @@ html {
 
 body {
     margin: 0;
-    font-family: system-ui, -apple-system, sans-serif;
+    font-family: "Google Sans Flex", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    /* Regular */
+    font-style: normal;
+    font-variation-settings:
+        "slnt" 0,
+        /* Default */
+        "wdth" 50,
+        /* UltraCondensed */
+        "ROND" 0;
     line-height: 1.5;
     background-color: #e5e7eb;
     color: #111827;
@@ -35,7 +45,18 @@ ul {
 
 h1,
 h2,
-h3,
+h3 {
+    margin: 0;
+    font-weight: 700;
+    /* Bold */
+    font-variation-settings:
+        "slnt" -5,
+        /* Default */
+        "wdth" 110,
+        /* Normal */
+        "ROND" 50;
+}
+
 p {
     margin-top: 0;
 }
@@ -51,7 +72,7 @@ p {
     grid-template-columns: auto 1fr auto;
     align-items: center;
     gap: 1rem;
-    padding: 0.75rem 1.5rem;
+    padding: .75rem 1.5rem;
     background-color: #1e293b;
     /* Visuele kleur: Donkerblauw/grijs */
     color: #ffffff;
@@ -63,7 +84,14 @@ p {
 }
 
 .topbar-brand {
-    font-weight: bold;
+    font-weight: 700;
+    /* Bold */
+    font-variation-settings:
+        "slnt" -5,
+        /* Default */
+        "wdth" 110,
+        /* Normal */
+        "ROND" 50;
 }
 
 .topbar-nav ul {
@@ -76,6 +104,24 @@ p {
 .topbar-actions {
     display: grid;
     justify-content: end;
+}
+
+.nav-button {
+    background-color: initial;
+    border: none;
+    cursor: pointer;
+    margin: 0;
+    color: #ffffff;
+    height: 100%;
+}
+
+.close-button {
+    background-color: initial;
+    border: none;
+    cursor: pointer;
+    margin: 0;
+    color: #000;
+    height: 100%;
 }
 
 /* ==========================================================================
@@ -99,7 +145,7 @@ p {
     bottom: 0;
     z-index: 200;
     width: min(320px, 85vw);
-    padding: 1.5rem;
+    padding: .75rem 1.5rem;
     background-color: #f8fafc;
     /* Visuele kleur: Lichtgrijs/wit */
     display: grid;
@@ -130,7 +176,9 @@ p {
     max-width: 1280px;
     margin: 0 auto;
     padding: 1.5rem;
-    gap: 1.5rem;
+    gap: 1rem
+        /*1.5rem*/
+    ;
     grid-template-columns: 340px 1fr;
     grid-template-rows: auto 1fr;
     grid-template-areas:
@@ -142,16 +190,19 @@ p {
 .main-feed {
     grid-area: main;
     display: grid;
-    gap: 1.5rem;
-    padding: 1rem;
-    background-color: #dbeafe;
-    /* Visuele kleur: Lichtblauw */
+    gap: 1rem
+        /*1.5rem*/
+    ;
+    /* padding: 1rem; */
+    /* Visuele kleur: Lichtblauw background-color: #dbeafe; */
 }
 
 .sidebar {
     grid-area: sidebar;
     display: grid;
-    gap: 1.5rem;
+    gap: 1rem
+        /*1.5rem*/
+    ;
     padding: 1rem;
     background-color: #fef3c7;
     /* Visuele kleur: Lichtgeel/amber */
@@ -220,9 +271,9 @@ p {
 .sidebar-miniposts {
     display: grid;
     gap: 1rem;
-    padding: 1rem;
-    background-color: #dcfce7;
-    /* Visuele kleur: Lichtgroen */
+    /*padding: 1rem;*/
+
+    /* Visuele kleur: Lichtgroen background-color: #dcfce7; */
 }
 
 .miniposts-grid {
@@ -233,9 +284,9 @@ p {
 .mini-post {
     display: grid;
     gap: 0.5rem;
-    padding: 0.75rem;
-    background-color: #bbf7d0;
-    /* Visuele kleur: Groen kaartje */
+    padding: 1rem;
+    border: 1px solid #bbf7d0;
+    /* Visuele kleur: Groen kaartje background-color: #bbf7d0; */
 }
 
 .mini-post-header {
@@ -256,6 +307,13 @@ p {
 .posts-list {
     display: grid;
     gap: 0.75rem;
+}
+
+.posts-pagination {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    justify-content: space-between;
 }
 
 .list-item {
@@ -327,12 +385,18 @@ xl	80rem (1280px)	@media (width >= 80rem) { ... }
     }
 }
 
+@media (max-width: 768px) {
+    .topbar {
+        padding: .5rem 1.5rem;
+    }
+}
+
 /* Mobiel (<= 640px): Alles stapelt verticaal op 1 kolom */
 @media (max-width: 640px) {
-    .page-grid {
+    /*.page-grid {
         padding: 0.75rem;
         gap: 1rem;
-    }
+    }*/
 
     .post-header {
         grid-template-columns: 1fr;
